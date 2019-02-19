@@ -1,14 +1,12 @@
 # _**Social Media Exploration Platform**_
 Project Overview
-## Swe573 Project Description
-(2019 Spring)
 
 This project involves creating a learning space for learners and teachers. It focuses on the basic principles of material with a query based approach. It aims to be an engaging platform that motivates critical thinking
 and understanding the relations among concepts.
 
 This platform will enable teachers to create material that exposes students to concepts and further exploration. In this context teacher is not
 necessarily a traditional teacher. Public education via any organization is
-possible. For example, the climate change or child health care by government or non-governmental organizations are good examples. Likewise, a
+possible. For example, climate change or child health care by government or non-governmental organizations are good examples. Likewise, a
 student club working on teaching programming to children would be a good
 example.
 
