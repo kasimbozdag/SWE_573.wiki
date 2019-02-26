@@ -2,7 +2,7 @@
 * **System:** The platform software about the learning space we are developing
 * **Users:** The people who will use the web applications.
 	* **Unregistered User**: A person who enters the system with limited access.
-	* **Registered User**: A person who has created his/her account and use the application with full access.
+	* **Registered User**: A person who has created his/her account and use the application with partial access based on user type.
 * **Teacher:** A type of registered user that is allowed to add content to the application
 * **Learner:** A type of registered user that is allowed to view the contents in the application and take quizzes.
 * **User type:** Type of registered users: Teacher and Learner.
@@ -35,7 +35,7 @@
       * 1.2.4.  Teachers shall be able to manage their course lessons.
          * 1.2.4.1. Teachers shall be able to add a lesson to a course.
          * 1.2.4.2. Teachers shall be able to add tags to a lesson that they created.
-         * 1.2.4.3. Teachers shall be able to add pre-requsite to a lesson that they created.
+         * 1.2.4.3. Teachers shall be able to add pre-requisite to a lesson that they created.
          * 1.2.4.4. Teachers shall be able to edit a lesson that they created.
          * 1.2.4.5. Teachers shall be able to make the lesson invisible by making it inactive.
       * 1.2.5.  Teachers shall be able to manage their lesson quizzes.
