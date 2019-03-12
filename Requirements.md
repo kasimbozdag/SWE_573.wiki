@@ -50,6 +50,9 @@
          * 1.2.6.4. Teachers shall be able to make the question invisible by making it inactive.
       * 1.2.7. Learners shall be able to view a lesson if they fulfilled the pre-requisite.
       * 1.2.8. Learners shall be able to take the quiz of a lesson that they have taken.
+         * 1.2.8.1. Learners shall be able to submit the quiz at any stage of the quiz. 
+         * 1.2.8.2. Learners shall be able to resume a quiz that they have taken and didn't finish.
+         * 1.2.8.3. Learners shall be able to see the answer of the question that they have answered.
       * 1.2.9. Learners shall be able to view the result of a quiz that they have taken.
       * 1.2.10. Learners shall be able to answer the question in a quiz.
       * 1.2.11. Users shall be able to do a search.
@@ -63,10 +66,7 @@
       * 1.2.13. Users shall be able to follow a topic.
 
 2. System Requirements
-   * 2.1. The system shall have a recommendation system.
-      * 2.1.1 System shall be able to recommend teachers to the learners.
-      * 2.1.2 System shall be able to recommend topics to the learners.
-   * 2.2  System shall assess the quizzes.
-   * 2.3 System shall be able to get tags from wikidata base on a keyword entered. 
+   * 2.1  System shall assess the quizzes.
+   * 2.2 System shall be able to get tags from wikidata base on a keyword entered. 
 
 ### Non-Functional Requirements
