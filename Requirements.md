@@ -12,7 +12,7 @@
 * **Quiz:** A series of question design to asses learners understanding of the lesson.
 * **Question:** A query about the content of the lesson.
 * **Pre-requisite:** A condition for being able to take a lesson. Not every lesson has a pre-requisite.
-* **Tag:** A label attached to a topic for the purpose of identification that has been retrieved from wikidata.
+* **Tag:** A label attached to a topic for the purpose of identification that has been retrieved from wikidata. A tag is consist of a label(keyword) and a source (wikidata reference (URI)). There will be a relation between a tag and a target (course, lesson, question ...) with an issuer.
 
 ## Requirements
 ### Functional Requirements
