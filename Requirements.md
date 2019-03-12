@@ -6,12 +6,13 @@
 * **Teacher:** A type of registered user that is allowed to add content to the application
 * **Learner:** A type of registered user that is allowed to view the contents in the application and take quizzes.
 * **User type:** Type of registered users: Teacher and Learner.
-* **Lesson:** A single Content added by a teacher
-* **Course:** A series of lessons arranged in a sequence by a teacher
+* **Sub-content:** A sub-content is consist of a sub-title and a picture and a short text. A sub-content must have a picture or a short text, sub-title is optional.
+* **Lesson:** A lesson consist of a title and a single sub-content or a series of arranged sub-content.
+* **Course:** A series of lessons arranged in a sequence by a teacher. A course will have a title, a short text description and a picture all mandatory.
 * **Password:** A secret series of characters that enables a user to access his/her own account. The password helps ensure that unauthorized users do not access that account. In addition, data files and programs may require a password.
 * **Quiz:** A series of question design to asses learners understanding of the lesson.
-* **Question:** A query about the content of the lesson.
-* **Pre-requisite:** A condition for being able to take a lesson. Not every lesson has a pre-requisite.
+* **Question:** A multi-choice question about the content of the lesson. A question will have four choices and a single answer.
+* **Pre-requisite:** A condition for being able to take a lesson. It could be a topic, a lesson or a quiz which was answered correctly %100. Not every lesson has a pre-requisite.
 * **Tag:** A label attached to a topic for the purpose of identification that has been retrieved from wikidata. A tag is consist of a label(keyword) and a source (wikidata reference (URI)). There will be a relation between a tag and a target (course, lesson, question ...) with an issuer.
 
 ## Requirements
@@ -52,7 +53,7 @@
       * 1.2.8. Learners shall be able to take the quiz of a lesson that they have taken.
          * 1.2.8.1. Learners shall be able to submit the quiz at any stage of the quiz. 
          * 1.2.8.2. Learners shall be able to resume a quiz that they have taken and didn't finish.
-         * 1.2.8.3. Learners shall be able to see the answer of the question that they have answered.
+         * 1.2.8.3. Learners shall be able to see the answer to the question that they have answered.
       * 1.2.9. Learners shall be able to view the result of a quiz that they have taken.
       * 1.2.10. Learners shall be able to answer the question in a quiz.
       * 1.2.11. Users shall be able to do a search.
@@ -66,7 +67,7 @@
       * 1.2.13. Users shall be able to follow a topic.
 
 2. System Requirements
-   * 2.1  System shall assess the quizzes.
-   * 2.2 System shall be able to get tags from wikidata base on a keyword entered. 
+   * 2.1 System shall assess the quizzes.
+   * 2.2 System shall be able to get tags from wikidata base on a keyword entered.
 
 ### Non-Functional Requirements
