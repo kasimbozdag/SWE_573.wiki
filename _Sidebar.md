@@ -4,6 +4,7 @@
 * [Mock-ups](https://github.com/kasimbozdag/SWE_573/wiki/Mock-ups)
 * Project Plan
     * [High level Project Plan](https://github.com/kasimbozdag/SWE_573/wiki/High-level-Project-Plan)
+    * [Design Plane](https://github.com/kasimbozdag/SWE_573/wiki/Design-Milestone-plan)
 
 ### Research
 * [Git](https://github.com/kasimbozdag/SWE_573/wiki/Git-as-a-versioning-system)
