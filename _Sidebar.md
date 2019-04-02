@@ -5,6 +5,7 @@
 * Project Plan
     * [High level Project Plan](https://github.com/kasimbozdag/SWE_573/wiki/High-level-Project-Plan)
     * [Design Plan](https://github.com/kasimbozdag/SWE_573/wiki/Design-Milestone-plan)
+    * [Implementation Milestone Plan](https://github.com/kasimbozdag/SWE_573/wiki/Implementation-Milestone-Plan)
 
 ### Research
 * [Git](https://github.com/kasimbozdag/SWE_573/wiki/Git-as-a-versioning-system)
