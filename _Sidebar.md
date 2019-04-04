@@ -8,6 +8,7 @@
     * [Implementation Milestone Plan](https://github.com/kasimbozdag/SWE_573/wiki/Implementation-Milestone-Plan)
 * Design Diagrams
     * [Use cases](https://github.com/kasimbozdag/SWE_573/wiki/Use-cases)
+    * [Class Diagram](https://github.com/kasimbozdag/SWE_573/wiki/Class-Diagram)
 
 ### Research
 * [Git](https://github.com/kasimbozdag/SWE_573/wiki/Git-as-a-versioning-system)
