@@ -9,6 +9,7 @@
 * Design Diagrams
     * [Use cases](https://github.com/kasimbozdag/SWE_573/wiki/Use-cases)
     * [Class Diagram](https://github.com/kasimbozdag/SWE_573/wiki/Class-Diagram)
+    * [Sequence Diagrams](https://github.com/kasimbozdag/SWE_573/wiki/Sequence-Diagrams)
 
 ### Research
 * [Git](https://github.com/kasimbozdag/SWE_573/wiki/Git-as-a-versioning-system)
